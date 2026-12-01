@@ -1,0 +1,104 @@
+.card {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  transition:
+    transform 0.2s,
+    border-color 0.2s,
+    box-shadow 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-2px);
+  border-color: var(--sage);
+  box-shadow: 0 6px 0 -2px var(--sage);
+}
+
+.shot {
+  background: color-mix(in srgb, var(--sage) 30%, #fff);
+  aspect-ratio: 16 / 9;
+}
+
+.shot img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.body {
+  padding: 22px 24px;
+  display: grid;
+  gap: 10px;
+  align-content: center;
+}
+
+.top {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px;
+}
+
+.title {
+  font-size: var(--text-lg);
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+
+.date {
+  color: var(--muted);
+  font-size: var(--text-sm);
+  white-space: nowrap;
+}
+
+.pitch {
+  color: var(--muted);
+  font-size: 0.9375rem;
+}
+
+.tags {
+  list-style: none;
+  margin: 2px 0 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.tags li {
+  font-size: 0.8125rem;
+  padding: 3px 10px;
+  border-radius: 999px;
+  background: var(--tag-sage);
+}
+
+.tags li:nth-child(even) {
+  background: var(--tag-peach);
+}
+
+.links {
+  display: flex;
+  gap: 18px;
+  font-size: var(--text-sm);
+  margin-top: 2px;
+}
+
+/* With a screenshot and enough room, image and text sit side by side,
+   and every other card flips sides. */
+@container projects (min-width: 620px) {
+  .hasImage {
+    grid-template-columns: minmax(0, 5fr) minmax(0, 6fr);
+  }
+
+  .hasImage .shot {
+    aspect-ratio: auto;
+    min-height: 220px;
+  }
+
+  .hasImage:nth-child(even) .shot {
+    order: 2;
+  }
+}

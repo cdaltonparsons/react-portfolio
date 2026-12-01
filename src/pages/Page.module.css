@@ -1,0 +1,40 @@
+.intro {
+  font-size: clamp(1.75rem, 3.6vw, 2.5rem);
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+  font-weight: 600;
+  max-width: 22ch;
+  margin-bottom: clamp(36px, 5vw, 56px);
+}
+
+.intro mark {
+  color: inherit;
+  background: linear-gradient(transparent 62%, var(--peach) 62%);
+}
+
+.pageTitle {
+  font-size: clamp(2rem, 4vw, 2.75rem);
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.lead {
+  color: var(--muted);
+  max-width: 60ch;
+  margin-bottom: 32px;
+}
+
+.sectionHead {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.sectionHead h2 {
+  font-size: 1.5rem;
+  letter-spacing: -0.01em;
+}
