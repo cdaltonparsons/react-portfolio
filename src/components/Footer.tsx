@@ -1,4 +1,5 @@
 import { site } from '../data/site'
+import ExternalLink from './ExternalLink'
 import styles from './Footer.module.css'
 
 const year = new Date().getFullYear()
@@ -10,12 +11,12 @@ export default function Footer() {
         © {year} {site.name}
       </span>
       <span className={styles.links}>
-        <a className="link" href={site.links.github} target="_blank" rel="noopener noreferrer">
+        <ExternalLink className="link" href={site.links.github}>
           GitHub
-        </a>
-        <a className="link" href={site.links.linkedin} target="_blank" rel="noopener noreferrer">
+        </ExternalLink>
+        <ExternalLink className="link" href={site.links.linkedin}>
           LinkedIn
-        </a>
+        </ExternalLink>
       </span>
     </footer>
   )

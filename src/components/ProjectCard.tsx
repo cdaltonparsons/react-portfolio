@@ -1,4 +1,5 @@
 import type { Project } from '../data/projects'
+import ExternalLink from './ExternalLink'
 import styles from './ProjectCard.module.css'
 
 type Props = {
@@ -30,13 +31,13 @@ export default function ProjectCard({ project, as: Heading = 'h3' }: Props) {
         </ul>
         <div className={styles.links}>
           {demo && (
-            <a className="link" href={demo}>
+            <ExternalLink className="link" href={demo}>
               Try it
-            </a>
+            </ExternalLink>
           )}
-          <a className="link" href={repo}>
+          <ExternalLink className="link" href={repo}>
             View code
-          </a>
+          </ExternalLink>
         </div>
       </div>
     </article>

@@ -1,5 +1,6 @@
 import { NavLink } from 'react-router-dom'
 import { site } from '../data/site'
+import ExternalLink from './ExternalLink'
 import styles from './Sidebar.module.css'
 
 export default function Sidebar() {
@@ -29,22 +30,12 @@ export default function Sidebar() {
         </nav>
 
         <div className={styles.buttons}>
-          <a
-            className={`${styles.btn} ${styles.primary}`}
-            href={site.links.github}
-            target="_blank"
-            rel="noopener noreferrer"
-          >
+          <ExternalLink className={`${styles.btn} ${styles.primary}`} href={site.links.github}>
             GitHub
-          </a>
-          <a
-            className={styles.btn}
-            href={site.links.linkedin}
-            target="_blank"
-            rel="noopener noreferrer"
-          >
+          </ExternalLink>
+          <ExternalLink className={styles.btn} href={site.links.linkedin}>
             LinkedIn
-          </a>
+          </ExternalLink>
         </div>
       </div>
     </aside>
