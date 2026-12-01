@@ -29,10 +29,20 @@ export default function Sidebar() {
         </nav>
 
         <div className={styles.buttons}>
-          <a className={`${styles.btn} ${styles.primary}`} href={site.links.github}>
+          <a
+            className={`${styles.btn} ${styles.primary}`}
+            href={site.links.github}
+            target="_blank"
+            rel="noopener noreferrer"
+          >
             GitHub
           </a>
-          <a className={styles.btn} href={site.links.linkedin}>
+          <a
+            className={styles.btn}
+            href={site.links.linkedin}
+            target="_blank"
+            rel="noopener noreferrer"
+          >
             LinkedIn
           </a>
         </div>

@@ -10,10 +10,10 @@ export default function Footer() {
         © {year} {site.name}
       </span>
       <span className={styles.links}>
-        <a className="link" href={site.links.github}>
+        <a className="link" href={site.links.github} target="_blank" rel="noopener noreferrer">
           GitHub
         </a>
-        <a className="link" href={site.links.linkedin}>
+        <a className="link" href={site.links.linkedin} target="_blank" rel="noopener noreferrer">
           LinkedIn
         </a>
       </span>
