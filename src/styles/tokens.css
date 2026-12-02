@@ -1,0 +1,30 @@
+/*
+ * The site's look in one file. Change a color here and it changes everywhere.
+ * Palette: sage and peach.
+ */
+:root {
+  /* Colors */
+  --bg: #faf8f5; /* page background, warm off-white */
+  --surface: #ffffff; /* cards */
+  --ink: #2b2b2b; /* main text */
+  --muted: #5f5f5f; /* secondary text */
+  --line: #e6e2dc; /* thin borders */
+  --sage: #b7c9b5; /* accent 1 */
+  --peach: #f2d0bc; /* accent 2 */
+  --deep: #4f6b52; /* links and buttons, dark enough for text */
+  --sidebar: color-mix(in srgb, var(--sage) 28%, var(--bg));
+  --tag-sage: color-mix(in srgb, var(--sage) 45%, #fff);
+  --tag-peach: color-mix(in srgb, var(--peach) 55%, #fff);
+
+  /* Type */
+  --font: 'Inter Variable', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+
+  /* Shape and spacing */
+  --radius: 12px;
+  --radius-lg: 14px;
+  --sidebar-width: 340px;
+  --gutter: clamp(20px, 4vw, 48px);
+}

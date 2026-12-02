@@ -1,0 +1,11 @@
+# Netlify reads this file when it builds the site.
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+# Send every address to the app, so links like /projects work when
+# someone opens them directly or refreshes the page.
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
